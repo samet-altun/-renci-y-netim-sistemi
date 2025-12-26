@@ -1,2 +1,2 @@
-# -renci-y-netim-sistemi
+öğrenci-yönetim-sistemi
 Githup ödevi
